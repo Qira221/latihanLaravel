@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/hello', function () {
     return "Hello world dari Laravel";
 });
+
+Route::get('/nama', function () {
+    return "Ariq";
+});
