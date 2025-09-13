@@ -6,10 +6,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/hello', function () {
-    return "Hello world dari Laravel";
-});
+use App\Http\Controllers\MahasiswaControler;
 
-Route::get('/nama', function () {
-    return "Ariq";
-});
+Route::get('/mahasiswa', [MahasiswaController::class,'index']);
+Route::get('/mahasiswa', [MahasiswaController::class,'store']);
